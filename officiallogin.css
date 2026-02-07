@@ -1,0 +1,50 @@
+body{
+    background:linear-gradient()
+}
+.form-box {
+    width: 100%;
+    max-width: 400px;
+    margin: 60px auto;
+    background: white;
+    background-color: lavender;
+    padding: 30px;
+    border-radius: 6px;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+     
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0a6cf1;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background-color: #084db0;
+}
+
+.form-box p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.form-box a {
+    color: #0a6cf1;
+    text-decoration: none;
+    font-weight: bold;
+}
